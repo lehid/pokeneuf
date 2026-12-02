@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 93,
+  "date": "2027-02-01",
+  "rows": [
+    "evo-friendship",
+    "evo-gen4",
+    "shape-quadruped"
+  ],
+  "cols": [
+    "type-dual",
+    "type-mono",
+    "name-short"
+  ],
+  "cellSizes": [
+    4,
+    9,
+    4,
+    36,
+    26,
+    3,
+    25,
+    67,
+    7
+  ],
+  "difficulty": 58
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 120,
+  "date": "2027-02-28",
+  "rows": [
+    "type-poison",
+    "color-blue",
+    "type-ghost"
+  ],
+  "cols": [
+    "stat-total-300",
+    "stat-speed-100",
+    "gen-3"
+  ],
+  "cellSizes": [
+    10,
+    3,
+    5,
+    18,
+    8,
+    32,
+    3,
+    3,
+    6
+  ],
+  "difficulty": 74
+}

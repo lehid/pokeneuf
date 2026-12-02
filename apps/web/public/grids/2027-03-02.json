@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 122,
+  "date": "2027-03-02",
+  "rows": [
+    "evo-base",
+    "evo-final",
+    "type-ground"
+  ],
+  "cols": [
+    "color-green",
+    "color-purple",
+    "shape-quadruped"
+  ],
+  "cellSizes": [
+    17,
+    17,
+    34,
+    20,
+    24,
+    33,
+    4,
+    4,
+    11
+  ],
+  "difficulty": 52
+}

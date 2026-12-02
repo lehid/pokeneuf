@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 100,
+  "date": "2027-02-08",
+  "rows": [
+    "evo-none",
+    "form-gmax",
+    "evo-middle"
+  ],
+  "cols": [
+    "type-mono",
+    "type-dual",
+    "shape-quadruped"
+  ],
+  "cellSizes": [
+    44,
+    33,
+    14,
+    7,
+    5,
+    4,
+    30,
+    29,
+    11
+  ],
+  "difficulty": 52
+}

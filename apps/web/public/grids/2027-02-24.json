@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 116,
+  "date": "2027-02-24",
+  "rows": [
+    "evo-gen4",
+    "stat-speed-100",
+    "evo-stage-3"
+  ],
+  "cols": [
+    "color-green",
+    "shape-quadruped",
+    "color-purple"
+  ],
+  "cellSizes": [
+    8,
+    12,
+    9,
+    5,
+    16,
+    9,
+    12,
+    8,
+    3
+  ],
+  "difficulty": 69
+}

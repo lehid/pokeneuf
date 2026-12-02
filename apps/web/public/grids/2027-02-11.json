@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 103,
+  "date": "2027-02-11",
+  "rows": [
+    "gen-1",
+    "type-bug",
+    "stat-total-300"
+  ],
+  "cols": [
+    "type-grass",
+    "color-red",
+    "shape-wings"
+  ],
+  "cellSizes": [
+    14,
+    16,
+    16,
+    3,
+    10,
+    16,
+    9,
+    6,
+    8
+  ],
+  "difficulty": 64
+}

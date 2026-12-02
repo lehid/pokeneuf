@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 91,
+  "date": "2027-01-30",
+  "rows": [
+    "color-red",
+    "type-fairy",
+    "color-yellow"
+  ],
+  "cols": [
+    "type-psychic",
+    "form-mega",
+    "gen-2"
+  ],
+  "cellSizes": [
+    5,
+    6,
+    12,
+    5,
+    3,
+    8,
+    9,
+    4,
+    12
+  ],
+  "difficulty": 77
+}

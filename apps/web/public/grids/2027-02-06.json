@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 98,
+  "date": "2027-02-06",
+  "rows": [
+    "color-yellow",
+    "form-mega",
+    "gen-2"
+  ],
+  "cols": [
+    "type-electric",
+    "type-normal",
+    "status-starter"
+  ],
+  "cellSizes": [
+    13,
+    4,
+    3,
+    3,
+    4,
+    8,
+    8,
+    15,
+    9
+  ],
+  "difficulty": 77
+}

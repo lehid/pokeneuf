@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 110,
+  "date": "2027-02-18",
+  "rows": [
+    "evo-friendship",
+    "evo-middle",
+    "gen-1"
+  ],
+  "cols": [
+    "stat-total-300",
+    "type-fairy",
+    "type-normal"
+  ],
+  "cellSizes": [
+    8,
+    4,
+    6,
+    7,
+    5,
+    7,
+    24,
+    5,
+    22
+  ],
+  "difficulty": 70
+}

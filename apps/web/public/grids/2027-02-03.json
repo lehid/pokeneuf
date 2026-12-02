@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 95,
+  "date": "2027-02-03",
+  "rows": [
+    "type-fire",
+    "status-legendary",
+    "type-ground"
+  ],
+  "cols": [
+    "color-brown",
+    "stat-speed-100",
+    "stat-attack-100"
+  ],
+  "cellSizes": [
+    9,
+    6,
+    9,
+    3,
+    10,
+    14,
+    14,
+    3,
+    17
+  ],
+  "difficulty": 70
+}

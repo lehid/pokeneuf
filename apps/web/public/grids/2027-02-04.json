@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 96,
+  "date": "2027-02-04",
+  "rows": [
+    "shape-wings",
+    "type-ice",
+    "type-grass"
+  ],
+  "cols": [
+    "evo-base",
+    "color-blue",
+    "name-double-letter"
+  ],
+  "cellSizes": [
+    15,
+    8,
+    7,
+    6,
+    7,
+    6,
+    19,
+    5,
+    11
+  ],
+  "difficulty": 68
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 99,
+  "date": "2027-02-07",
+  "rows": [
+    "gen-3",
+    "evo-baby",
+    "evo-final"
+  ],
+  "cols": [
+    "type-fairy",
+    "type-psychic",
+    "name-has-z"
+  ],
+  "cellSizes": [
+    5,
+    20,
+    3,
+    5,
+    4,
+    3,
+    7,
+    19,
+    8
+  ],
+  "difficulty": 77
+}

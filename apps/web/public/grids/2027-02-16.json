@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 108,
+  "date": "2027-02-16",
+  "rows": [
+    "type-dragon",
+    "type-flying",
+    "stat-attack-100"
+  ],
+  "cols": [
+    "stat-speed-100",
+    "color-green",
+    "name-has-y"
+  ],
+  "cellSizes": [
+    6,
+    3,
+    3,
+    14,
+    7,
+    6,
+    27,
+    12,
+    14
+  ],
+  "difficulty": 70
+}

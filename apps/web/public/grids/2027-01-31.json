@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 92,
+  "date": "2027-01-31",
+  "rows": [
+    "gen-4",
+    "color-purple",
+    "type-fighting"
+  ],
+  "cols": [
+    "evo-middle",
+    "stat-total-300",
+    "evo-final"
+  ],
+  "cellSizes": [
+    6,
+    15,
+    49,
+    4,
+    7,
+    24,
+    3,
+    5,
+    14
+  ],
+  "difficulty": 65
+}

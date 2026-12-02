@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 119,
+  "date": "2027-02-27",
+  "rows": [
+    "shape-wings",
+    "gen-4",
+    "stat-attack-100"
+  ],
+  "cols": [
+    "color-yellow",
+    "type-normal",
+    "type-water"
+  ],
+  "cellSizes": [
+    8,
+    15,
+    4,
+    7,
+    17,
+    14,
+    5,
+    10,
+    14
+  ],
+  "difficulty": 65
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 114,
+  "date": "2027-02-22",
+  "rows": [
+    "status-starter",
+    "type-poison",
+    "type-steel"
+  ],
+  "cols": [
+    "gen-4",
+    "stat-total-500",
+    "evo-final"
+  ],
+  "cellSizes": [
+    9,
+    12,
+    12,
+    8,
+    9,
+    20,
+    10,
+    13,
+    11
+  ],
+  "difficulty": 60
+}

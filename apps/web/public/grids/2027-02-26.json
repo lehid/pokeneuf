@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 118,
+  "date": "2027-02-26",
+  "rows": [
+    "type-rock",
+    "size-height-50cm",
+    "gen-1"
+  ],
+  "cols": [
+    "evo-middle",
+    "type-bug",
+    "name-starts-vowel"
+  ],
+  "cellSizes": [
+    4,
+    3,
+    6,
+    4,
+    11,
+    13,
+    26,
+    12,
+    25
+  ],
+  "difficulty": 67
+}

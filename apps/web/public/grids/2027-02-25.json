@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 117,
+  "date": "2027-02-25",
+  "rows": [
+    "size-height-2m",
+    "stat-total-300",
+    "evo-stone"
+  ],
+  "cols": [
+    "color-brown",
+    "gen-2",
+    "gen-3"
+  ],
+  "cellSizes": [
+    7,
+    9,
+    13,
+    20,
+    21,
+    33,
+    5,
+    4,
+    7
+  ],
+  "difficulty": 62
+}

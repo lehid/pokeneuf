@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 101,
+  "date": "2027-02-09",
+  "rows": [
+    "type-flying",
+    "stat-total-500",
+    "type-ghost"
+  ],
+  "cols": [
+    "gen-4",
+    "color-purple",
+    "evo-gen4"
+  ],
+  "cellSizes": [
+    14,
+    9,
+    10,
+    41,
+    12,
+    29,
+    8,
+    8,
+    4
+  ],
+  "difficulty": 58
+}

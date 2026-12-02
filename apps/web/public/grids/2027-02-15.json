@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 107,
+  "date": "2027-02-15",
+  "rows": [
+    "stat-total-500",
+    "color-purple",
+    "gen-4"
+  ],
+  "cols": [
+    "type-dual",
+    "type-psychic",
+    "evo-none"
+  ],
+  "cellSizes": [
+    64,
+    21,
+    39,
+    27,
+    4,
+    7,
+    53,
+    9,
+    19
+  ],
+  "difficulty": 43
+}

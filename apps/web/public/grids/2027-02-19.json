@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 111,
+  "date": "2027-02-19",
+  "rows": [
+    "evo-stone",
+    "gen-2",
+    "type-ghost"
+  ],
+  "cols": [
+    "size-height-50cm",
+    "type-mono",
+    "name-ends-a"
+  ],
+  "cellSizes": [
+    8,
+    15,
+    3,
+    19,
+    51,
+    7,
+    3,
+    7,
+    4
+  ],
+  "difficulty": 69
+}

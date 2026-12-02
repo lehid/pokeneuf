@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 97,
+  "date": "2027-02-05",
+  "rows": [
+    "size-height-50cm",
+    "shape-upright",
+    "evo-stone"
+  ],
+  "cols": [
+    "type-water",
+    "type-poison",
+    "color-green"
+  ],
+  "cellSizes": [
+    20,
+    10,
+    15,
+    27,
+    12,
+    19,
+    4,
+    5,
+    3
+  ],
+  "difficulty": 63
+}

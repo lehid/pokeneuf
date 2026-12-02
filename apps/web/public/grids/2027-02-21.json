@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 113,
+  "date": "2027-02-21",
+  "rows": [
+    "status-legendary",
+    "type-ground",
+    "evo-baby"
+  ],
+  "cols": [
+    "color-yellow",
+    "color-blue",
+    "shape-upright"
+  ],
+  "cellSizes": [
+    5,
+    6,
+    10,
+    3,
+    10,
+    18,
+    3,
+    4,
+    14
+  ],
+  "difficulty": 76
+}

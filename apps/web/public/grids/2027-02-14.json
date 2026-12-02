@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 106,
+  "date": "2027-02-14",
+  "rows": [
+    "color-yellow",
+    "status-fossil",
+    "type-ice"
+  ],
+  "cols": [
+    "gen-3",
+    "shape-upright",
+    "evo-final"
+  ],
+  "cellSizes": [
+    10,
+    18,
+    19,
+    4,
+    4,
+    6,
+    6,
+    8,
+    10
+  ],
+  "difficulty": 70
+}

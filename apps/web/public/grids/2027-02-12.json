@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": 104,
+  "date": "2027-02-12",
+  "rows": [
+    "size-height-50cm",
+    "gen-2",
+    "form-mega"
+  ],
+  "cols": [
+    "status-legendary",
+    "color-blue",
+    "type-ground"
+  ],
+  "cellSizes": [
+    3,
+    21,
+    9,
+    5,
+    15,
+    10,
+    5,
+    13,
+    4
+  ],
+  "difficulty": 71
+}
